@@ -1,0 +1,31 @@
+[package]
+name = "yomu"
+version = "0.6.0"
+license = "MIT"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+eframe = "0.32"
+egui = "0.32"
+rfd = "0.15"
+crossbeam-channel = "0.5"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+sha2 = "0.10"
+tempfile = "3"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+roxmltree = "0.21"
+percent-encoding = "2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "ico"] }
+pdfium-render = { version = "0.9.6", default-features = false, features = ["pdfium_8125", "image_025", "thread_safe"] }
+cosmic-text = { version = "0.19", default-features = false, features = ["std", "swash"] }
+resvg = { version = "0.45.1", default-features = false, features = ["text", "raster-images"] }
+html-escape = "0.3.1"
+data-url = "0.3"
+unicode-script = "0.5"
+imagesize = "0.13"
+jpeg-decoder = { version = "0.3.2", default-features = false }
+
+[build-dependencies]
+cc = "1"
