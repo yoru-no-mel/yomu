@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>yomu</string>
+    <key>CFBundleIdentifier</key><string>io.github.yoru-no-mel.yomu</string>
+    <key>CFBundleName</key><string>yomu</string>
+    <key>CFBundleDisplayName</key><string>yomu</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.6.0</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>CFBundleIconFile</key><string>Yomu</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key><string>PDF document</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key><array><string>com.adobe.pdf</string></array>
+            <key>NSDocumentClass</key><string>YomuOpenDocument</string>
+        </dict>
+        <dict>
+            <key>CFBundleTypeName</key><string>EPUB publication</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key><array><string>org.idpf.epub-container</string></array>
+            <key>NSDocumentClass</key><string>YomuOpenDocument</string>
+        </dict>
+    </array>
+</dict>
+</plist>
