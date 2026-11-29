@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Yomu
+Comment=Read PDF and EPUB documents
+Exec=yomu %f
+Icon=io.github.yoru-no-mel.yomu
+Terminal=false
+Categories=Office;Viewer;
+MimeType=application/pdf;application/epub+zip;
